@@ -1,0 +1,18 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: brown;
+}
+
+img {
+  width: 250px;
+}
+
+
+li {
+  margin-bottom: 15px;
+}

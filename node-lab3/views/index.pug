@@ -1,0 +1,14 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    title Products
+  body
+    h1 Products
+    if products.length
+      ul
+        each product in products
+          li
+            | #{product.name || '(unnamed)'} - Quantity: #{product.quantity != null ? product.quantity : '—'} - #{product.category || 'General'} (id: #{product.id})
+    else
+      p No products in inventory
